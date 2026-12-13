@@ -159,7 +159,7 @@ function printPlan(){
  '<div class="dp-sectionlabel">01 / ÖĞÜN LİSTESİ</div><div class="dp-meals">'+groups.join('')+'</div>'+
  '<div class="dp-sectionlabel">02 / GÜNLÜK DEĞİŞİM ÖZETİ</div><div class="dp-exchanges">'+tab(G.slice(0,5))+tab(G.slice(5))+'</div>'+
  '<div class="dp-macros"><b>Gün sonu makro tahmini</b>'+MN.map((n,i)=>'<span>'+esc(n)+' <strong>'+fmt(e.total.a[i])+' g · %'+fmt(e.total.p[i])+'</strong></span>').join('')+'</div>'+
- '<div class="dp-note">* Planlanan: henüz tüketilmemiş öğünler. Kalan: günlük hedef − tüketilen. Negatif kalan hedef aşımıdır. Enerji hesabı yaklaşık değişim değerlerine dayanır.</div>';
+ '<div class="dp-note">* Günlük su tüketimi 2-2,5 litre olmalıdır. Sakatat, kızartma, alkol, salam, sucuk, sosis, katı yağ, meşrubat, yağlı etler yasaktır. Haftada 2-3 kez kurubaklagiller tüketiniz. (1 porsiyon kurubaklagil= 1 et veya 1 ekmek)</div>';
  document.body.appendChild(t);
  // Use the actual printed width to choose a compact typography variant without hiding foods.
  t.classList.add('dp-measuring');const maxHeight=271*96/25.4;
