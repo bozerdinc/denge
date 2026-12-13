@@ -1,0 +1,11 @@
+DENGE – PWA KURULUM
+
+1. Eski sitede Ayarlar bölümünden JSON yedeği alın.
+2. ZIP içindeki 6 uygulama dosyasını GitHub Pages'in hâlihazırda yayın yaptığı klasöre birlikte yükleyin. index.html dosyasını değiştirin. Klasör yapısını ve mevcut internet adresini koruyun.
+3. GitHub Pages yayınlandıktan sonra HTTPS adresini açın.
+4. Android: Chrome menüsü > Uygulamayı yükle / Ana ekrana ekle. iPhone: Safari > Paylaş > Ana Ekrana Ekle.
+5. İlk çevrimiçi açılıştan sonra Sağlık sayfasında çevrimdışı desteği kontrol edin. Ardından uçak modunda uygulamayı yeniden açarak deneyin.
+
+Veriler tarayıcıda tutulur; şifreli değildir. Aynı origin ve tarayıcı profili korunursa eski localStorage kayıtları normalde korunur. iOS'ta ana ekran uygulaması ayrı depolama kullanabilir; gerekirse JSON yedeğini içe aktarın. Yedekler sağlık bilgileri içerebilir; herkese açık depoya yüklemeyin.
+Yeni sürüm yayınlarken sw.js içindeki CACHE sürümünü de artırın.
+Renk temaları görsel tercihtir, klinik kural değildir.
