@@ -59,7 +59,8 @@ let excess=round(actual.yag+fixed.yag+auto.yag-state.goals.yag),plain=choose('ek
 const fatNeed=Math.max(0,round(state.goals.yag-actual.yag-fixed.yag-auto.yag));const desiredFat=distribute(Math.max(0,round(state.goals.yag-actual.yag-fixed.yag)),open,'yag');const fatWeights=open.map(m=>({...m,w:{...m.w,yag:Math.max(0,round(desiredFat[m.id]-sumRows(rows[m.id]).yag))}}));const fat=distribute(fatNeed,fatWeights,'yag');open.forEach(m=>{let f=choose('yag',8,m.id==='b'?'blackolive':'oil');if(f&&fat[m.id]>0){let r=row(f.id,fat[m.id]);rows[m.id].push(r);add(auto,sumRows([r]));}alloc[m.id].yag=sumRows(rows[m.id]).yag;});return {actual,fixed,auto,rows,alloc,open};}
 function breakfastOrder(f){
  const n=norm(f.name),ex=f.ex||{};
- if(f.id==='lighttea'||n.includes('çay')&&f.cat===9)return 0;
+ // Kahvaltıda içecekler, besin değişim grubundan bağımsız olarak en üstte gösterilir.
+ if(['lighttea','milk','kefir','ayran','lemonjuice','mandarinjuice','orangejuice','grapejuice'].includes(f.id)||((f.cat===4||f.cat===5||f.cat===9)&&/^(?:açık çay|çay\b|bitki çayı|süt(?:\s|$)|kefir\b|ayran\b|kahve\b|su(?:\s|$))|(?:meyve suyu|suyu)$/.test(n)))return 0;
  if(ex.peynir>0||ex.peyniraz>0||CHEESE.has(f.id))return 10;
  if(f.id==='egg'||f.cat===1)return 12;
  if(f.cat===4)return 14;
@@ -70,7 +71,7 @@ function breakfastOrder(f){
  if(f.cat===7)return 60;
  return 50;
 }
-function mealFoodCategory(f,m){if(m!=='b')return CATS[f.cat];const k=breakfastOrder(f);return ({0:'İçecek',10:'Peynir',12:'Yumurta / et',14:'Süt / yoğurt',20:'Zeytin',25:'Yağ / ek besin',30:'Sebze / söğüş',40:'Meyve',60:'Ekmek'})[k]||CATS[f.cat];}
+function mealFoodCategory(f,m){if(m!=='b')return CATS[f.cat];const k=breakfastOrder(f);return ({0:'İçecek',10:'Peynir',12:'Yumurta / et',14:'Yoğurt / süt ürünleri',20:'Zeytin',25:'Yağ / ek besin',30:'Sebze / söğüş',40:'Meyve',60:'Ekmek'})[k]||CATS[f.cat];}
 function sortRows(rows,m){const rank=f=>m==='b'?breakfastOrder(f):f.cat;return rows.map((r,i)=>({r,i})).sort((a,b)=>rank(rowFood(a.r))-rank(rowFood(b.r))||a.i-b.i);}
 function remaining(c,g){return round(state.goals[g]-c.actual[g]);}function unallocated(c,g){return round(state.goals[g]-c.actual[g]-c.fixed[g]-c.auto[g]);}
 function render(){const p=location.hash.slice(1);view=['gun','ayarlar','tercihler','degisim','enerji'].includes(p)?p:'gun';document.querySelectorAll('nav a').forEach(a=>{if(a.dataset.page===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(view==='gun')renderDay();if(view==='ayarlar')renderSettings();if(view==='tercihler')renderPrefs();if(view==='degisim')renderExchange();if(view==='enerji')renderEnergy();}
