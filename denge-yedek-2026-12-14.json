@@ -1,0 +1,177 @@
+{
+  "version": 2,
+  "teaV": 1,
+  "health": {
+    "conditions": [],
+    "rules": {},
+    "caps": {},
+    "water": null,
+    "fluid": false,
+    "notes": "",
+    "theme": "green",
+    "role": "patient"
+  },
+  "profile": {
+    "age": "",
+    "height": "",
+    "weight": "",
+    "sex": "",
+    "activity": "1.2",
+    "mode": "maintain"
+  },
+  "energyDraft": null,
+  "allocDraft": {},
+  "energyGoal": 2500,
+  "name": "",
+  "goals": {
+    "sut": 4,
+    "et": 4,
+    "peynir": 1,
+    "peyniraz": 0,
+    "ekmek": 15,
+    "sebze": 2,
+    "meyve": 6,
+    "yag": 6,
+    "tohum": 0,
+    "salata": 3
+  },
+  "meals": [
+    {
+      "id": "b",
+      "name": "Kahvaltı",
+      "time": "07:00",
+      "w": {
+        "sut": 1,
+        "et": 0,
+        "peynir": 1,
+        "peyniraz": 1,
+        "ekmek": 4,
+        "sebze": 0,
+        "meyve": 1,
+        "yag": 2,
+        "tohum": 1,
+        "salata": 1
+      }
+    },
+    {
+      "id": "s1",
+      "name": "Ara öğün 1",
+      "time": "09:45",
+      "w": {
+        "sut": 0,
+        "et": 0,
+        "peynir": 0,
+        "peyniraz": 0,
+        "ekmek": 0,
+        "sebze": 0,
+        "meyve": 1,
+        "yag": 0,
+        "tohum": 0,
+        "salata": 0
+      }
+    },
+    {
+      "id": "l",
+      "name": "Öğle yemeği",
+      "time": "12:10",
+      "w": {
+        "sut": 1,
+        "et": 2,
+        "peynir": 0,
+        "peyniraz": 0,
+        "ekmek": 6,
+        "sebze": 1,
+        "meyve": 1,
+        "yag": 2,
+        "tohum": 0,
+        "salata": 1
+      }
+    },
+    {
+      "id": "s2",
+      "name": "Ara öğün 2",
+      "time": "15:00",
+      "w": {
+        "sut": 1,
+        "et": 0,
+        "peynir": 0,
+        "peyniraz": 0,
+        "ekmek": 0,
+        "sebze": 0,
+        "meyve": 1,
+        "yag": 0,
+        "tohum": 1,
+        "salata": 0
+      }
+    },
+    {
+      "id": "d",
+      "name": "Akşam yemeği",
+      "time": "17:30",
+      "w": {
+        "sut": 1,
+        "et": 2,
+        "peynir": 0,
+        "peyniraz": 0,
+        "ekmek": 5,
+        "sebze": 1,
+        "meyve": 1,
+        "yag": 2,
+        "tohum": 0,
+        "salata": 1
+      }
+    },
+    {
+      "id": "s3",
+      "name": "Ara öğün 3",
+      "time": "19:30",
+      "w": {
+        "sut": 0,
+        "et": 0,
+        "peynir": 0,
+        "peyniraz": 0,
+        "ekmek": 0,
+        "sebze": 0,
+        "meyve": 1,
+        "yag": 0,
+        "tohum": 0,
+        "salata": 0
+      }
+    }
+  ],
+  "prefs": [
+    "lighttea",
+    "milk",
+    "yogurt",
+    "kefir",
+    "ayran",
+    "cheese",
+    "cheeselow",
+    "lorlow",
+    "egg",
+    "lor",
+    "beef",
+    "chicken",
+    "fish",
+    "lentilsoup",
+    "tarhana",
+    "bulgur",
+    "pasta",
+    "bread",
+    "oats",
+    "apple",
+    "orange",
+    "mandarin",
+    "banana",
+    "pear",
+    "walnut",
+    "nuts",
+    "oil",
+    "blackolive",
+    "greenolive",
+    "veg",
+    "salad"
+  ],
+  "custom": [],
+  "days": {}
+}
