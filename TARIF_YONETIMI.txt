@@ -1,0 +1,7 @@
+DENGE v10 – TARİF YÖNETİMİ
+GitHub Pages güncellemesi: index.html ve sw.js dosyalarını mevcut yayın klasörüne birlikte yükleyin. Önce mevcut uygulamadan JSON yedeği alın. Eski adresi koruyun.
+Diyetisyen moduna mevcut parola ile geçin, Tarif yönetimi sayfasını açın.
+95 önceki tarif kaydı korunur. İncele düğmesi ile kaynak, porsiyon, makro ve değişim değerleri düzenlenebilir. Taslak kaydet kaydı pasifleştirir. Onayla ve aktif et yerel seçimlere açar; sağlık kuralları geçerlidir. Daha önce kaydedilmiş öğünler değişmez.
+Malzeme hesaplayıcı: yenilebilir gram, 100 g başına kcal/KH/protein/yağ ve her malzemenin HTTPS kaynak bağlantısını girin. Porsiyon sayısını, varsa pişmiş toplam ağırlığı girin. Mevcut gram bazlı değişim referansı seçilirse yaklaşık değişim hesabı yapılır. Referansı olmayan malzemelerin değişimleri elle değerlendirilir. Pişirme kayıpları hesaplanmaz. Hesaplanan makroları ve değişimleri doğrulayın; özellikle şeker, alerjen, yağ ve tuz için kişiye uygunluğu inceleyin.
+Tarif JSON indir: yerel ekleme ve düzenlemeleri aktarır; hasta verileri içermez. Tarif JSON yükle: yeni kayıtları onaysız taslak olarak ekler; mevcut yerel veya hazır aktif kayıtları değiştirmez. Bu özellik merkezi senkronizasyon değildir. Tam yedek mevcut Ayarlar bölümünden alınabilir.
+Onay resmî klinik doğrulama değildir. Kaynak bağlantısının doğruluğu ve içeriği diyetisyen tarafından denetlenmelidir. Yerel arayüz parolası gerçek yetkilendirme sağlamaz.
