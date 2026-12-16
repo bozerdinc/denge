@@ -1,0 +1,11 @@
+DENGE v11 — Ortak besin listesi
+
+İlk güncelleme: index.html, sw.js, foods.json dosyalarını mevcut GitHub Pages yayın klasörüne yükleyin.
+Uygulama GitHub’a yazmaz, erişim anahtarı istemez.
+Diyetisyen > Tarif yönetimi > Yayını kontrol et > Yayın dosyasını hazırla > foods.json indir.
+Yayın öncesi değişiklikleri ve kaynak bağlantılarını inceleyin. Sadece foods.json dosyasını GitHub üzerinden elle güncelleyin.
+Yeni ortak liste açılışta kontrol edilir. Düzenleme başladıysa bir sonraki açılışta uygulanır. Geçersiz veya erişilemeyen dosya mevcut listeyi bozmaz.
+Eski sürüme dönmek için GitHub geçmişinden önceki JSON içeriğini alıp revision değerini mevcut yayımdan daha yüksek bir sayı yaparak yeniden yayımlayın.
+Yerel tarif taslakları ve kişisel onaylar ortak listeye göre önceliklidir. Paylaşım dosyasında yalnız onaylı tarifler ve mevcut genel katalog vardır; kişisel kayıtlar yoktur. Serbest tarif notları yeni yayınlara dahil edilmez. Yemek adları, ölçüler ve kaynak URL'lerinde kişisel veri olmamalıdır.
+Eski kimlikler korunur; tarifleri silmek yerine pasifleştirin. Mevcut onaysız kayıtlar aktif edilmez.
+Canlı GitHub/PWA ve fiziksel telefon testleri yapılmamıştır.

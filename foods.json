@@ -1,0 +1,3661 @@
+{
+  "format": "denge-foods-v1",
+  "revision": 1,
+  "published": "2026-12-16",
+  "foods": [
+    {
+      "id": "milk",
+      "name": "Süt",
+      "cat": 4,
+      "measure": "1 su bardağı",
+      "amount": 200,
+      "unit": "ml",
+      "ex": {
+        "sut": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "yogurt",
+      "name": "Yoğurt",
+      "cat": 4,
+      "measure": "4 tepeleme yemek kaşığı",
+      "amount": 150,
+      "unit": "ml",
+      "ex": {
+        "sut": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "kefir",
+      "name": "Kefir",
+      "cat": 4,
+      "measure": "1 su bardağı",
+      "amount": 200,
+      "unit": "ml",
+      "ex": {
+        "sut": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "ayran",
+      "name": "Ayran",
+      "cat": 4,
+      "measure": "2 su bardağı",
+      "amount": 400,
+      "unit": "ml",
+      "ex": {
+        "sut": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "strained",
+      "name": "Süzme yoğurt",
+      "cat": 4,
+      "measure": "2 yemek kaşığı",
+      "amount": 80,
+      "unit": "ml",
+      "ex": {
+        "sut": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "beef",
+      "name": "Kırmızı et",
+      "cat": 1,
+      "measure": "1 köfte kadar",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "mince",
+      "name": "Kıyma",
+      "cat": 1,
+      "measure": "1 köfte kadar",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "chop",
+      "name": "Pirzola (kemiksiz)",
+      "cat": 1,
+      "measure": "1 köfte kadar",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "cube",
+      "name": "Kuşbaşı et",
+      "cat": 1,
+      "measure": "3–4 küçük parça",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "steak",
+      "name": "Biftek",
+      "cat": 1,
+      "measure": "PDF ölçüsü: 1 orta büyüklükte",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": "Ev ölçüsü ile gramı farklı olabilir; gramı doğrulayın."
+    },
+    {
+      "id": "chicken",
+      "name": "Tavuk eti (derisiz)",
+      "cat": 1,
+      "measure": "1 köfte kadar",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "turkey",
+      "name": "Hindi eti (derisiz)",
+      "cat": 1,
+      "measure": "1 köfte kadar",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "fish",
+      "name": "Balık",
+      "cat": 1,
+      "measure": "1 köfte kadar",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "egg",
+      "name": "Yumurta",
+      "cat": 1,
+      "measure": "1 adet",
+      "amount": 50,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "cheese",
+      "name": "Beyaz peynir (yarım yağlı)",
+      "cat": 1,
+      "measure": "2 parmak boyutu",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "peynir": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "lor",
+      "name": "Lor peyniri (yarım yağlı)",
+      "cat": 1,
+      "measure": "2 yemek kaşığı",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "peynir": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "cokelek",
+      "name": "Çökelek (yarım yağlı)",
+      "cat": 1,
+      "measure": "2 yemek kaşığı",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "peynir": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "kasar",
+      "name": "Kaşar peyniri (yarım yağlı)",
+      "cat": 1,
+      "measure": "2 parmak boyutu (20 g)",
+      "amount": 20,
+      "unit": "g",
+      "ex": {
+        "peynir": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "beans",
+      "name": "Kuru baklagil (et alternatifi)",
+      "cat": 1,
+      "measure": "4 yemek kaşığı",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "sucuk",
+      "name": "Sucuk",
+      "cat": 1,
+      "measure": "3 küçük dilim",
+      "amount": 20,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": "Otomatik öneride kapalı."
+    },
+    {
+      "id": "floursoup",
+      "name": "Un çorbası",
+      "cat": 0,
+      "measure": "1 kase",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "lentilsoup",
+      "name": "Mercimek çorbası",
+      "cat": 0,
+      "measure": "1 kase",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "tarhana",
+      "name": "Tarhana çorbası",
+      "cat": 0,
+      "measure": "1 kase",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "noodlesoup",
+      "name": "Şehriye çorbası",
+      "cat": 0,
+      "measure": "1 kase",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "ricesoup",
+      "name": "Pirinç çorbası",
+      "cat": 0,
+      "measure": "1 kase",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "rice",
+      "name": "Pirinç pilavı",
+      "cat": 3,
+      "measure": "3 yemek kaşığı",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "bulgur",
+      "name": "Bulgur pilavı",
+      "cat": 3,
+      "measure": "3 yemek kaşığı",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "noodle",
+      "name": "Erişte pilavı",
+      "cat": 3,
+      "measure": "3 yemek kaşığı",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "pasta",
+      "name": "Makarna",
+      "cat": 3,
+      "measure": "3 yemek kaşığı",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "potato",
+      "name": "Patates",
+      "cat": 3,
+      "measure": "1 küçük boy",
+      "amount": 90,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "whitebread",
+      "name": "Beyaz ekmek",
+      "cat": 7,
+      "measure": "1 ince dilim",
+      "amount": 25,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": "PDF: daha seyrek tercih."
+    },
+    {
+      "id": "bread",
+      "name": "Tam tahıllı ekmek / çavdar / kepek",
+      "cat": 7,
+      "measure": "1 ince dilim",
+      "amount": 25,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "yufka",
+      "name": "Yufka ekmek",
+      "cat": 7,
+      "measure": "⅛ adet",
+      "amount": 25,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "bun",
+      "name": "Hamburger ekmeği (küçük)",
+      "cat": 7,
+      "measure": "½ adet",
+      "amount": 25,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "etimek",
+      "name": "Etimek",
+      "cat": 7,
+      "measure": "2 adet",
+      "amount": 20,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "sandbread",
+      "name": "Sandviç ekmeği",
+      "cat": 7,
+      "measure": "⅓ adet",
+      "amount": 25,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "galeta",
+      "name": "Galeta",
+      "cat": 7,
+      "measure": "2 adet",
+      "amount": 25,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "flour",
+      "name": "Un",
+      "cat": 7,
+      "measure": "3 silme yemek kaşığı",
+      "amount": 20,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "chestnut",
+      "name": "Kestane",
+      "cat": 7,
+      "measure": "2 orta boy",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "corn",
+      "name": "Haşlanmış mısır",
+      "cat": 7,
+      "measure": "½ küçük boy",
+      "amount": 70,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "popcorn",
+      "name": "Patlamış mısır",
+      "cat": 7,
+      "measure": "1 su bardağı",
+      "amount": 20,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "leblebi",
+      "name": "Leblebi",
+      "cat": 7,
+      "measure": "½ çay bardağı",
+      "amount": 20,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "dietbisc",
+      "name": "Şekersiz diyet bisküvi",
+      "cat": 7,
+      "measure": "4 adet",
+      "amount": 20,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "saltbisc",
+      "name": "Tuzlu bisküvi",
+      "cat": 7,
+      "measure": "2 adet",
+      "amount": 15,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "oats",
+      "name": "Yulaf ezmesi",
+      "cat": 7,
+      "measure": "2 tepeleme yemek kaşığı",
+      "amount": 20,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "simitquarter",
+      "name": "Simit (ekmek alternatifi)",
+      "cat": 7,
+      "measure": "¼ adet",
+      "amount": 25,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": "Bütün simit için PDF karma yemek kaydı ayrıca yağ içeriyor."
+    },
+    {
+      "id": "grisini",
+      "name": "Grisini",
+      "cat": 7,
+      "measure": "6 adet",
+      "amount": 20,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "beansbread",
+      "name": "Kuru baklagil (ekmek alternatifi)",
+      "cat": 7,
+      "measure": "4 yemek kaşığı",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "apple",
+      "name": "Elma",
+      "cat": 5,
+      "measure": "1 küçük boy",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "orange",
+      "name": "Portakal",
+      "cat": 5,
+      "measure": "1 orta boy",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "mandarin",
+      "name": "Mandalina",
+      "cat": 5,
+      "measure": "1 büyük boy",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "lemon",
+      "name": "Limon",
+      "cat": 5,
+      "measure": "1 orta boy",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "bitterorange",
+      "name": "Turunç",
+      "cat": 5,
+      "measure": "1 orta boy",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "grapefruit",
+      "name": "Greyfurt",
+      "cat": 5,
+      "measure": "½ orta boy",
+      "amount": 125,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "apricot",
+      "name": "Kayısı (taze)",
+      "cat": 5,
+      "measure": "3 küçük boy",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "banana",
+      "name": "Muz",
+      "cat": 5,
+      "measure": "1 küçük boy / ½ büyük boy",
+      "amount": 50,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "fig",
+      "name": "İncir (taze)",
+      "cat": 5,
+      "measure": "1 adet",
+      "amount": 75,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "cherry",
+      "name": "Kiraz",
+      "cat": 5,
+      "measure": "12 adet",
+      "amount": 75,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "sourcherry",
+      "name": "Vişne",
+      "cat": 5,
+      "measure": "14 adet",
+      "amount": 80,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "loquat",
+      "name": "Yeni dünya",
+      "cat": 5,
+      "measure": "4 adet",
+      "amount": 60,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "redplum",
+      "name": "Kırmızı erik",
+      "cat": 5,
+      "measure": "3 adet",
+      "amount": 125,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "greenplum",
+      "name": "Yeşil erik",
+      "cat": 5,
+      "measure": "10 adet",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "strawberry",
+      "name": "Çilek",
+      "cat": 5,
+      "measure": "12 adet",
+      "amount": 175,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "peach",
+      "name": "Şeftali",
+      "cat": 5,
+      "measure": "1 orta boy",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "pear",
+      "name": "Armut",
+      "cat": 5,
+      "measure": "1 orta boy",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "quince",
+      "name": "Ayva",
+      "cat": 5,
+      "measure": "¼ orta boy",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "pomegranate",
+      "name": "Nar",
+      "cat": 5,
+      "measure": "½ orta boy",
+      "amount": 80,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "kiwi",
+      "name": "Kivi",
+      "cat": 5,
+      "measure": "1 orta boy",
+      "amount": 150,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "plum",
+      "name": "Mürdüm eriği",
+      "cat": 5,
+      "measure": "3 adet",
+      "amount": 60,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": "PDF ikinci satırda 80 g da veriyor; ilk değer kullanıldı."
+    },
+    {
+      "id": "melon",
+      "name": "Kavun",
+      "cat": 5,
+      "measure": "⅛ orta boy",
+      "amount": 125,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "watermelon",
+      "name": "Karpuz",
+      "cat": 5,
+      "measure": "⅛ orta boy",
+      "amount": 150,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "raisins",
+      "name": "Kuru üzüm",
+      "cat": 5,
+      "measure": "1 yemek kaşığı",
+      "amount": 20,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "dates",
+      "name": "Hurma",
+      "cat": 5,
+      "measure": "3 adet",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "lemonjuice",
+      "name": "Limon suyu",
+      "cat": 5,
+      "measure": "1,5 çay bardağı",
+      "amount": 150,
+      "unit": "ml",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "mandarinjuice",
+      "name": "Mandalina suyu",
+      "cat": 5,
+      "measure": "1,5 çay bardağı",
+      "amount": 150,
+      "unit": "ml",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "orangejuice",
+      "name": "Portakal suyu",
+      "cat": 5,
+      "measure": "1,5 çay bardağı",
+      "amount": 150,
+      "unit": "ml",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "grapes",
+      "name": "Üzüm",
+      "cat": 5,
+      "measure": "1 küçük salkım",
+      "amount": 50,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "grapejuice",
+      "name": "Üzüm suyu",
+      "cat": 5,
+      "measure": "1 çay bardağı",
+      "amount": 100,
+      "unit": "ml",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "pineapple",
+      "name": "Ananas",
+      "cat": 5,
+      "measure": "1 dilim",
+      "amount": 75,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "mulberry",
+      "name": "Dut",
+      "cat": 5,
+      "measure": "½ su bardağı",
+      "amount": 50,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "oil",
+      "name": "Sıvı yağ (yemeğe eklenen)",
+      "cat": 8,
+      "measure": "1 tatlı kaşığı",
+      "amount": 5,
+      "unit": "g",
+      "ex": {
+        "yag": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "walnut",
+      "name": "Ceviz",
+      "cat": 8,
+      "measure": "2 adet / 1 yemek kaşığı",
+      "amount": 10,
+      "unit": "g",
+      "ex": {
+        "tohum": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "nuts",
+      "name": "Fındık / fıstık / badem",
+      "cat": 8,
+      "measure": "5–6 adet / 1 yemek kaşığı",
+      "amount": 10,
+      "unit": "g",
+      "ex": {
+        "tohum": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "blackolive",
+      "name": "Siyah zeytin",
+      "cat": 8,
+      "measure": "5 adet",
+      "amount": 10,
+      "unit": "g",
+      "ex": {
+        "yag": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "greenolive",
+      "name": "Yeşil zeytin",
+      "cat": 8,
+      "measure": "10 adet",
+      "amount": 10,
+      "unit": "g",
+      "ex": {
+        "yag": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "butter",
+      "name": "Tereyağı",
+      "cat": 8,
+      "measure": "1 tatlı kaşığı",
+      "amount": 5,
+      "unit": "g",
+      "ex": {
+        "yag": 1
+      },
+      "note": ""
+    },
+    {
+      "id": "veg",
+      "name": "Etsiz sebze yemeği",
+      "cat": 2,
+      "measure": "5–6 yemek kaşığı",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Pişirme yağı: liste porsiyonu başına 1 yağ değişimi dahil. Ayrı yağ eklemeyin."
+    },
+    {
+      "id": "salad",
+      "name": "Yağsız, tuzsuz salata / söğüş",
+      "cat": 6,
+      "measure": "1 öğün",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "salata": 1
+      },
+      "note": "Eklenen yağ varsa ayrıca kaydedin."
+    },
+    {
+      "id": "asure",
+      "name": "Aşure",
+      "cat": 8,
+      "measure": "1 kase",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "pepper",
+      "name": "Etli biber dolması",
+      "cat": 1,
+      "measure": "2 orta boy",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 2,
+        "ekmek": 1,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "zucchini",
+      "name": "Etli kabak dolması",
+      "cat": 1,
+      "measure": "2 orta boy",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 1,
+        "ekmek": 1,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "meatpotato",
+      "name": "Etli patates yemeği",
+      "cat": 1,
+      "measure": "5 yemek kaşığı",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 1,
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "pide",
+      "name": "Etli pide",
+      "cat": 1,
+      "measure": "1 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 2,
+        "ekmek": 4,
+        "yag": 2
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "sarma",
+      "name": "Etli yaprak sarma",
+      "cat": 1,
+      "measure": "6 orta boy",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 2,
+        "ekmek": 1,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "gozleme",
+      "name": "Gözleme",
+      "cat": 7,
+      "measure": "1 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 7,
+        "yag": 2
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "burger",
+      "name": "Hamburger (büyük)",
+      "cat": 1,
+      "measure": "1 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 2,
+        "ekmek": 3
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "burgersmall",
+      "name": "Hamburger (küçük)",
+      "cat": 1,
+      "measure": "1 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 1.5,
+        "ekmek": 2
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "iclikofte",
+      "name": "İçli köfte (haşlama)",
+      "cat": 1,
+      "measure": "1 orta boy",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "et": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "karniyarik",
+      "name": "Karnıyarık",
+      "cat": 1,
+      "measure": "1 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 1,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "kisir",
+      "name": "Kısır",
+      "cat": 3,
+      "measure": "6 yemek kaşığı",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "crepe",
+      "name": "Krep",
+      "cat": 7,
+      "measure": "1 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "lahmacun",
+      "name": "Lahmacun",
+      "cat": 1,
+      "measure": "1 orta boy",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 1,
+        "ekmek": 2,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "manti",
+      "name": "Mantı",
+      "cat": 3,
+      "measure": "6 yemek kaşığı",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 0.5,
+        "ekmek": 2,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "lentilkofte",
+      "name": "Mercimek köftesi",
+      "cat": 1,
+      "measure": "1 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "pudding",
+      "name": "Muhallebi (şekersiz)",
+      "cat": 4,
+      "measure": "1 kase",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sut": 1,
+        "ekmek": 0.5
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "potatosalad",
+      "name": "Patates salatası",
+      "cat": 2,
+      "measure": "3 yemek kaşığı",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza (karışık)",
+      "cat": 1,
+      "measure": "1 küçük boy",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3,
+        "ekmek": 6,
+        "yag": 3
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "pogaca",
+      "name": "Poğaça",
+      "cat": 7,
+      "measure": "1 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 3,
+        "yag": 2
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "sandwich",
+      "name": "Peynirli sandviç",
+      "cat": 7,
+      "measure": "1 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 3,
+        "peynir": 2
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "simit",
+      "name": "Simit (bütün)",
+      "cat": 7,
+      "measure": "1 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 4,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "ricepudding",
+      "name": "Sütlaç (şekersiz)",
+      "cat": 4,
+      "measure": "1 kase",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sut": 1,
+        "ekmek": 0.5
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "borek",
+      "name": "Yufka böreği",
+      "cat": 7,
+      "measure": "2 kibrit kutusu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 0.5,
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "olivepepper",
+      "name": "Zeytinyağlı biber dolması",
+      "cat": 2,
+      "measure": "2 küçük boy",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "olivesarma",
+      "name": "Zeytinyağlı lahana dolması",
+      "cat": 2,
+      "measure": "4 adet",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "yag": 1
+      },
+      "note": "Karma yemek: belirtilen tüm gruplardan aynı anda düşülür."
+    },
+    {
+      "id": "cheeselow",
+      "name": "Beyaz peynir (az yağlı / yağsız)",
+      "cat": 1,
+      "measure": "2 parmak boyutu",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "peyniraz": 1
+      },
+      "note": "Fotoğraftaki az yağlı/yağsız peynir makroları; ev ölçüsü PDF peynir ölçüsünden alınmıştır."
+    },
+    {
+      "id": "lorlow",
+      "name": "Lor peyniri (az yağlı / yağsız)",
+      "cat": 1,
+      "measure": "2 yemek kaşığı",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "peyniraz": 1
+      },
+      "note": "Yağ oranını ürün etiketinden doğrulayın."
+    },
+    {
+      "id": "lighttea",
+      "name": "Açık çay (şekersiz)",
+      "cat": 9,
+      "measure": "1 çay bardağı",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "Şekersiz ve sütsüz: değişim ve enerji hesabına dahil edilmez."
+    },
+    {
+      "id": "ek2026_hamsi",
+      "name": "Hamsi (yağ eklenmeden)",
+      "cat": 1,
+      "measure": "Tartılmış yenilebilir miktar",
+      "amount": 35,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. 35 g çiğ, yenilebilir balık; pişirme yağı hariç. Protein yaklaşık 6 g esas alınmıştır.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-hamsi-81"
+    },
+    {
+      "id": "ek2026_levrek",
+      "name": "Levrek (yetiştirme, yağ eklenmeden)",
+      "cat": 1,
+      "measure": "Tartılmış yenilebilir miktar",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. 30 g çiğ, yenilebilir balık; gerçek yağ ve enerji et değişimi ortalamasından düşük olabilir. Protein yaklaşık 6 g esas alınmıştır.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-levrek-yetistirme-85"
+    },
+    {
+      "id": "ek2026_cipura",
+      "name": "Çipura (yetiştirme, yağ eklenmeden)",
+      "cat": 1,
+      "measure": "Tartılmış yenilebilir miktar",
+      "amount": 30,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. 30 g çiğ, yenilebilir balık; gerçek yağ miktarı değişir. Protein yaklaşık 6 g esas alınmıştır.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-cipura-yetistirme-511"
+    },
+    {
+      "id": "ek2026_alabalik",
+      "name": "Gökkuşağı alabalığı (yağ eklenmeden)",
+      "cat": 1,
+      "measure": "Tartılmış yenilebilir miktar",
+      "amount": 32,
+      "unit": "g",
+      "ex": {
+        "et": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. 32 g çiğ, yenilebilir balık; gerçek yağ miktarı değişir. Protein yaklaşık 6 g esas alınmıştır.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-alabalik-gokkusagi-yetistirme-513"
+    },
+    {
+      "id": "ek2026_brokoli",
+      "name": "Brokoli (yağsız)",
+      "cat": 2,
+      "measure": "Tartılmış çiğ sebze",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "sebze": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yenilebilir çiğ ağırlık; sebze grubu yaklaşık eşdeğeri, gerçek makrolar değişir. Yağ eklenirse ayrıca kaydedin.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-brokoli-249"
+    },
+    {
+      "id": "ek2026_brokoli_zeytin",
+      "name": "Brokoli yemeği (5 g zeytinyağlı)",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Örnek tarif: 100 g yenilebilir çiğ sebze + 5 g zeytinyağı. Başka malzeme veya yağ eklenirse ayrıca hesaplayın; pişmiş ağırlık verilmemiştir.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-brokoli-249"
+    },
+    {
+      "id": "ek2026_karnabahar",
+      "name": "Karnabahar (yağsız)",
+      "cat": 2,
+      "measure": "Tartılmış çiğ sebze",
+      "amount": 150,
+      "unit": "g",
+      "ex": {
+        "sebze": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yenilebilir çiğ ağırlık; sebze grubu yaklaşık eşdeğeri, gerçek makrolar değişir. Yağ eklenirse ayrıca kaydedin.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-karnabahar-248"
+    },
+    {
+      "id": "ek2026_karnabahar_zeytin",
+      "name": "Karnabahar yemeği (5 g zeytinyağlı)",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Örnek tarif: 150 g yenilebilir çiğ sebze + 5 g zeytinyağı. Başka malzeme veya yağ eklenirse ayrıca hesaplayın; pişmiş ağırlık verilmemiştir.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-karnabahar-248"
+    },
+    {
+      "id": "ek2026_pirasa",
+      "name": "Pırasa (yağsız)",
+      "cat": 2,
+      "measure": "Tartılmış çiğ sebze",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "sebze": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yenilebilir çiğ ağırlık; sebze grubu yaklaşık eşdeğeri, gerçek makrolar değişir. Yağ eklenirse ayrıca kaydedin.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-pirasa-235"
+    },
+    {
+      "id": "ek2026_pirasa_zeytin",
+      "name": "Pırasa yemeği (5 g zeytinyağlı)",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Örnek tarif: 100 g yenilebilir çiğ sebze + 5 g zeytinyağı. Başka malzeme veya yağ eklenirse ayrıca hesaplayın; pişmiş ağırlık verilmemiştir.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-pirasa-235"
+    },
+    {
+      "id": "ek2026_bamya",
+      "name": "Taze bamya (yağsız)",
+      "cat": 2,
+      "measure": "Tartılmış çiğ sebze",
+      "amount": 85,
+      "unit": "g",
+      "ex": {
+        "sebze": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yenilebilir çiğ ağırlık; sebze grubu yaklaşık eşdeğeri, gerçek makrolar değişir. Yağ eklenirse ayrıca kaydedin.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-bamya-221"
+    },
+    {
+      "id": "ek2026_bamya_zeytin",
+      "name": "Taze bamya yemeği (5 g zeytinyağlı)",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Örnek tarif: 85 g yenilebilir çiğ sebze + 5 g zeytinyağı. Başka malzeme veya yağ eklenirse ayrıca hesaplayın; pişmiş ağırlık verilmemiştir.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-bamya-221"
+    },
+    {
+      "id": "ek2026_enginar",
+      "name": "Enginar (yağsız)",
+      "cat": 2,
+      "measure": "Tartılmış çiğ sebze",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "sebze": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yenilebilir çiğ ağırlık; sebze grubu yaklaşık eşdeğeri, gerçek makrolar değişir. Yağ eklenirse ayrıca kaydedin.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-enginar-241"
+    },
+    {
+      "id": "ek2026_enginar_zeytin",
+      "name": "Enginar yemeği (5 g zeytinyağlı)",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Örnek tarif: 100 g yenilebilir çiğ sebze + 5 g zeytinyağı. Başka malzeme veya yağ eklenirse ayrıca hesaplayın; pişmiş ağırlık verilmemiştir.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-enginar-241"
+    },
+    {
+      "id": "ek2026_ispanak",
+      "name": "Ispanak (yağsız)",
+      "cat": 2,
+      "measure": "Tartılmış çiğ sebze",
+      "amount": 100,
+      "unit": "g",
+      "ex": {
+        "sebze": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yenilebilir çiğ ağırlık; sebze grubu yaklaşık eşdeğeri, gerçek makrolar değişir. Yağ eklenirse ayrıca kaydedin.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-ispanak-268"
+    },
+    {
+      "id": "ek2026_ispanak_zeytin",
+      "name": "Ispanak yemeği (5 g zeytinyağlı)",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Örnek tarif: 100 g yenilebilir çiğ sebze + 5 g zeytinyağı. Başka malzeme veya yağ eklenirse ayrıca hesaplayın; pişmiş ağırlık verilmemiştir.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-ispanak-268"
+    },
+    {
+      "id": "ek2026_kabak",
+      "name": "Sakız kabağı (yağsız)",
+      "cat": 2,
+      "measure": "Tartılmış çiğ sebze",
+      "amount": 150,
+      "unit": "g",
+      "ex": {
+        "sebze": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yenilebilir çiğ ağırlık; sebze grubu yaklaşık eşdeğeri, gerçek makrolar değişir. Yağ eklenirse ayrıca kaydedin.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-kabak-yazlik-sakiz-acik-yesil-198"
+    },
+    {
+      "id": "ek2026_kabak_zeytin",
+      "name": "Sakız kabağı yemeği (5 g zeytinyağlı)",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Örnek tarif: 150 g yenilebilir çiğ sebze + 5 g zeytinyağı. Başka malzeme veya yağ eklenirse ayrıca hesaplayın; pişmiş ağırlık verilmemiştir.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-kabak-yazlik-sakiz-acik-yesil-198"
+    },
+    {
+      "id": "ek2026_balkabagi",
+      "name": "Balkabağı (şekersiz) (yağsız)",
+      "cat": 2,
+      "measure": "Tartılmış çiğ sebze",
+      "amount": 70,
+      "unit": "g",
+      "ex": {
+        "sebze": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yenilebilir çiğ ağırlık; sebze grubu yaklaşık eşdeğeri, gerçek makrolar değişir. Yağ eklenirse ayrıca kaydedin.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-kabak-kislik-balkabagi-200"
+    },
+    {
+      "id": "ek2026_balkabagi_zeytin",
+      "name": "Balkabağı (şekersiz) yemeği (5 g zeytinyağlı)",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Örnek tarif: 70 g yenilebilir çiğ sebze + 5 g zeytinyağı. Başka malzeme veya yağ eklenirse ayrıca hesaplayın; pişmiş ağırlık verilmemiştir.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-kabak-kislik-balkabagi-200"
+    },
+    {
+      "id": "ek2026_kuruincir",
+      "name": "Kuru incir (İzmir)",
+      "cat": 5,
+      "measure": "Tartılmış kuru meyve",
+      "amount": 23,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yaklaşık 15 g karbonhidrat; adet büyüklüğüne göre tartın.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-incir-kuru-izmir-529"
+    },
+    {
+      "id": "ek2026_kurukayisi",
+      "name": "Kuru kayısı (Hacıhaliloğlu, kükürtlü)",
+      "cat": 5,
+      "measure": "Tartılmış kuru meyve",
+      "amount": 27,
+      "unit": "g",
+      "ex": {
+        "meyve": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yaklaşık 15 g karbonhidrat; adet büyüklüğüne göre tartın.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-kayisi-hacihaliloglu-kukurtlu-kuru-348"
+    },
+    {
+      "id": "ek2026_antep",
+      "name": "Antep fıstığı (kavrulmamış iç)",
+      "cat": 8,
+      "measure": "Tartılmış iç",
+      "amount": 10,
+      "unit": "g",
+      "ex": {
+        "tohum": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. Yaklaşık 5 g yağ, 2 g protein; kabuk hariç.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-antep-fistigi-ic-kavlatilmamis-taze-405"
+    },
+    {
+      "id": "ek2026_nohut",
+      "name": "Nohut yemeği (örnek etsiz tarif)",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu",
+      "amount": null,
+      "unit": "g",
+      "ex": {
+        "ekmek": 1,
+        "et": 0.5,
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. 35 g kuru nohut + 3 g zeytinyağı; yaklaşık 14,5 g karbonhidrat, 6,5 g protein, 4,9 g yağ. Yağ dahil; ek malzeme yok. Pişmiş ağırlık değişir.",
+      "source": "https://turkomp.tarimorman.gov.tr/food-nohut-kocbasi-kuru-158"
+    },
+    {
+      "id": "ek2026_zeytinyagi",
+      "name": "Sızma zeytinyağı",
+      "cat": 8,
+      "measure": "1 tatlı kaşığı (tartılmış)",
+      "amount": 5,
+      "unit": "g",
+      "ex": {
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. 5 g yağ; yemeğin içinde sayılmışsa ikinci kez eklemeyin.",
+      "source": "https://turkomp.tarimorman.gov.tr/component_result-yag-toplam-4"
+    },
+    {
+      "id": "ek2026_aycicekyagi",
+      "name": "Ayçiçek yağı",
+      "cat": 8,
+      "measure": "1 tatlı kaşığı (tartılmış)",
+      "amount": 5,
+      "unit": "g",
+      "ex": {
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. 5 g yağ; yemeğin içinde sayılmışsa ikinci kez eklemeyin.",
+      "source": "https://turkomp.tarimorman.gov.tr/component_result-yag-toplam-4"
+    },
+    {
+      "id": "ek2026_findikyagi",
+      "name": "Fındık yağı",
+      "cat": 8,
+      "measure": "1 tatlı kaşığı (tartılmış)",
+      "amount": 5,
+      "unit": "g",
+      "ex": {
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. 5 g yağ; yemeğin içinde sayılmışsa ikinci kez eklemeyin.",
+      "source": "https://turkomp.tarimorman.gov.tr/component_result-yag-toplam-4"
+    },
+    {
+      "id": "ek2026_kanolayagi",
+      "name": "Kanola yağı",
+      "cat": 8,
+      "measure": "1 tatlı kaşığı (tartılmış)",
+      "amount": 5,
+      "unit": "g",
+      "ex": {
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. 5 g yağ; yemeğin içinde sayılmışsa ikinci kez eklemeyin.",
+      "source": "https://turkomp.tarimorman.gov.tr/component_result-yag-toplam-4"
+    },
+    {
+      "id": "ek2026_misiryagi",
+      "name": "Mısır yağı",
+      "cat": 8,
+      "measure": "1 tatlı kaşığı (tartılmış)",
+      "amount": 5,
+      "unit": "g",
+      "ex": {
+        "yag": 1
+      },
+      "note": "Yeni · Yaklaşık değişim. 5 g yağ; yemeğin içinde sayılmışsa ikinci kez eklemeyin.",
+      "source": "https://turkomp.tarimorman.gov.tr/component_result-yag-toplam-4"
+    },
+    {
+      "id": "mutfak26_001",
+      "name": "Ezogelin çorbası",
+      "cat": 0,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1.25,
+        "et": 0.5,
+        "yag": 0.75
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 142 kcal; KH 18.4 g, protein 5 g, yağ 5.8 g, sodyum 789 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 153.25 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99033/red-lentil-bulgur-soup.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 142,
+        "cho": 18.4,
+        "protein": 5,
+        "fat": 5.8,
+        "sodium": 789,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_002",
+      "name": "Yayla çorbası",
+      "cat": 0,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 0.75,
+        "sut": 0.25,
+        "et": 0.125,
+        "yag": 1
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 137 kcal; KH 13.5 g, protein 4 g, yağ 7.4 g, sodyum 824 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 133.125 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99046/yogurt-soup.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 137,
+        "cho": 13.5,
+        "protein": 4,
+        "fat": 7.4,
+        "sodium": 824,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_003",
+      "name": "Toyga çorbası",
+      "cat": 0,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1.25,
+        "sut": 0.375,
+        "et": 0.25,
+        "yag": 0.875
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Nohut, dövme ve yoğurtlu tarif. Bakanlık tarifinin 1/6’i: 179 kcal; KH 22.3 g, protein 6.2 g, yağ 7.7 g, sodyum 916 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 184.38 kcal; KH 22.12 g, protein 6.25 g, yağ 7.88 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99043/toyga-soup.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 179,
+        "cho": 22.3,
+        "protein": 6.2,
+        "fat": 7.7,
+        "sodium": 916,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_004",
+      "name": "Mercimekli erişte çorbası",
+      "cat": 0,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "et": 0.5,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Mercimek, erişte, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_005",
+      "name": "Domates çorbası",
+      "cat": 0,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 0.5,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Domates, un, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_006",
+      "name": "Sütlü domates çorbası",
+      "cat": 0,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 0.5,
+        "sut": 0.5,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Domates, un, süt, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_007",
+      "name": "Sebze çorbası",
+      "cat": 0,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 0.5,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Sebze, patates, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_008",
+      "name": "Tavuklu şehriye çorbası",
+      "cat": 0,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 0.75,
+        "et": 1,
+        "yag": 0.875
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Tavuk suyu ve margarin içeren tarif. Bakanlık tarifinin 1/6’i: 160 kcal; KH 11.6 g, protein 7.4 g, yağ 9.2 g, sodyum 804 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 159.38 kcal; KH 11.25 g, protein 7.50 g, yağ 9.38 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99021/chicken-soup-with-vermicelli.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 160,
+        "cho": 11.6,
+        "protein": 7.4,
+        "fat": 9.2,
+        "sodium": 804,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_009",
+      "name": "Düğün çorbası",
+      "cat": 0,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 0.3125,
+        "et": 0.875,
+        "yag": 0.75
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Kuzu eti, yumurta ve un; yoğurt içermeyen tarif. Bakanlık tarifinin 1/6’i: 118 kcal; KH 4.7 g, protein 5.7 g, yağ 8.3 g, sodyum 810 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 115.38 kcal; KH 4.69 g, protein 5.88 g, yağ 8.12 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99047/wedding-soup.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 118,
+        "cho": 4.7,
+        "protein": 5.7,
+        "fat": 8.3,
+        "sodium": 810,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_010",
+      "name": "Tutmaç çorbası",
+      "cat": 0,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1.375,
+        "sut": 0.375,
+        "et": 0.375,
+        "yag": 0.5
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Yoğurtlu Tutmaç aşı. Bakanlık tarifinin 1/6’i: 185 kcal; KH 23.7 g, protein 7.6 g, yağ 6.9 g, sodyum 884 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 184.62 kcal; KH 24.00 g, protein 7.25 g, yağ 6.62 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99024/green-lentil---noodle-soup.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 185,
+        "cho": 23.7,
+        "protein": 7.6,
+        "fat": 6.9,
+        "sodium": 884,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_011",
+      "name": "Ayran aşı çorbası",
+      "cat": 0,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "et": 0.5,
+        "sut": 1
+      },
+      "note": "TARİF TASLAĞI • Yoğurt, buğday, nohut; soğuk tarif, ek yağ yok. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_012",
+      "name": "Kara çorba",
+      "cat": 0,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "et": 0.5,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Baklagil, dövme, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_013",
+      "name": "Adana kebap",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3,
+        "yag": 2
+      },
+      "note": "TARİF TASLAĞI • Kıyma, ek yağ; lavaş hariç. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_014",
+      "name": "Urfa kebap",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3,
+        "yag": 2
+      },
+      "note": "TARİF TASLAĞI • Kıyma, ek yağ; lavaş hariç. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_015",
+      "name": "Tavuk şiş",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 5.75,
+        "sebze": 2.75,
+        "yag": 1.75
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 568 kcal; KH 17 g, protein 39.9 g, yağ 38.1 g, sodyum 900 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 563.5 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98855/chicken-shish-kebab.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 568,
+        "cho": 17,
+        "protein": 39.9,
+        "fat": 38.1,
+        "sodium": 900,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_016",
+      "name": "Et şiş",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/8’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 4.5,
+        "sebze": 1,
+        "yag": 4
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/8’i: 530 kcal; KH 6.7 g, protein 29 g, yağ 42.5 g, sodyum 911 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 522.5 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98967/shish-kebab.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 530,
+        "cho": 6.7,
+        "protein": 29,
+        "fat": 42.5,
+        "sodium": 911,
+        "servings": 8
+      }
+    },
+    {
+      "id": "mutfak26_017",
+      "name": "Izgara köfte",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3
+      },
+      "note": "TARİF TASLAĞI • Kıyma; ekmek ve ek yağ içermeyen model. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_018",
+      "name": "İzmir köfte",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 0.25,
+        "sebze": 0.75,
+        "et": 2.375,
+        "yag": 2.375
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Patatessiz bakanlık tarifi; 2 köfte ve sos. Bakanlık tarifinin 1/6’i: 314 kcal; KH 8.7 g, protein 16.4 g, yağ 23.6 g, sodyum 896 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 311.75 kcal; KH 8.25 g, protein 16.25 g, yağ 23.75 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98957/izmir-meat-ball-with-tomatoe-sauce.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 314,
+        "cho": 8.7,
+        "protein": 16.4,
+        "fat": 23.6,
+        "sodium": 896,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_019",
+      "name": "Hasanpaşa köfte",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "et": 2,
+        "sut": 0.5,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Köfte, patates, süt, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_020",
+      "name": "Sulu köfte",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 0.6875,
+        "et": 1.75
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Pirinçli, yumurta-limon terbiyeli sulu köfte; ayrı tarif çeşidi. Bakanlık tarifinin 1/6’i: 178 kcal; KH 10.7 g, protein 13.1 g, yağ 8.7 g, sodyum 834 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 167.50 kcal; KH 10.31 g, protein 11.88 g, yağ 8.75 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98961/meat-balls-with-rice-and-egg---lemon-sauce.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 178,
+        "cho": 10.7,
+        "protein": 13.1,
+        "fat": 8.7,
+        "sodium": 834,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_021",
+      "name": "Patlıcan kebabı",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 2,
+        "sebze": 2,
+        "yag": 3.5
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 359 kcal; KH 11.6 g, protein 16.2 g, yağ 28.1 g, sodyum 847 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 359.5 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98954/eggplant-kebab.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 359,
+        "cho": 11.6,
+        "protein": 16.2,
+        "fat": 28.1,
+        "sodium": 847,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_022",
+      "name": "Çökertme kebabı",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "et": 3,
+        "sut": 1,
+        "yag": 2
+      },
+      "note": "TARİF TASLAĞI • Et, patates, yoğurt, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_023",
+      "name": "İskender kebap",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 3,
+        "et": 3,
+        "sut": 1,
+        "sebze": 0.5,
+        "yag": 2
+      },
+      "note": "TARİF TASLAĞI • Et, pide, yoğurt, domates sosu, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_024",
+      "name": "Et döner (tabak)",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Et, ek yağ; ekmek hariç. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_025",
+      "name": "Tavuk döner dürüm",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 3,
+        "et": 3,
+        "sebze": 0.5,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Tavuk, lavaş, sebze, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_026",
+      "name": "Tas kebabı",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3.25,
+        "ekmek": 1.25,
+        "sebze": 0.5,
+        "yag": 2
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 423 kcal; KH 21.3 g, protein 23.3 g, yağ 26.8 g, sodyum 844 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 415.25 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98952/bowl-kebab.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 423,
+        "cho": 21.3,
+        "protein": 23.3,
+        "fat": 26.8,
+        "sodium": 844,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_027",
+      "name": "Et sote",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Et, biber, domates, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_028",
+      "name": "Tavuk sote",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Tavuk, sebze, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_029",
+      "name": "Orman kebabı",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/8’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3.5,
+        "ekmek": 0.75,
+        "sebze": 0.5,
+        "yag": 1.75
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/8’i: 391 kcal; KH 13.9 g, protein 22.8 g, yağ 26.8 g, sodyum 559 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 387.25 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98955/forest-kebab.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 391,
+        "cho": 13.9,
+        "protein": 22.8,
+        "fat": 26.8,
+        "sodium": 559,
+        "servings": 8
+      }
+    },
+    {
+      "id": "mutfak26_030",
+      "name": "Hünkar beğendi",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3.75,
+        "ekmek": 0.75,
+        "sebze": 1,
+        "sut": 0.5,
+        "peynir": 0.25,
+        "yag": 3
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 539 kcal; KH 21.3 g, protein 30.4 g, yağ 37 g, sodyum 1210 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 546.5 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99109/sultans-delight.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 539,
+        "cho": 21.3,
+        "protein": 30.4,
+        "fat": 37,
+        "sodium": 1210,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_031",
+      "name": "Ali nazik",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 3,
+        "sut": 1,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Et, patlıcan, yoğurt, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_032",
+      "name": "Keşkek (etli)",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/10’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1.875,
+        "et": 2.375,
+        "yag": 2
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Kuzu etli, nohutlu ve dövmeli tarif. Bakanlık tarifinin 1/10’i: 378 kcal; KH 28.1 g, protein 18 g, yağ 22.1 g, sodyum 760 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 381.38 kcal; KH 28.12 g, protein 18.00 g, yağ 21.88 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98979/beaten-pilaf.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 378,
+        "cho": 28.1,
+        "protein": 18,
+        "fat": 22.1,
+        "sodium": 760,
+        "servings": 10
+      }
+    },
+    {
+      "id": "mutfak26_033",
+      "name": "Etli kuru fasulye",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "et": 2,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Kuru fasulye, et, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_034",
+      "name": "Etli nohut",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2.125,
+        "et": 2.125,
+        "yag": 0.25
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Kemikli et ve margarinli nohut tarifi. Bakanlık tarifinin 1/6’i: 301 kcal; KH 32.7 g, protein 17 g, yağ 11.9 g, sodyum 695 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 302.38 kcal; KH 31.88 g, protein 17.00 g, yağ 11.88 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98943/chickpea-stew-with-meat.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 301,
+        "cho": 32.7,
+        "protein": 17,
+        "fat": 11.9,
+        "sodium": 695,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_035",
+      "name": "Yeşil mercimek yemeği",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "et": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Mercimek, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_036",
+      "name": "Etsiz kuru fasulye",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "et": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Fasulye, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_037",
+      "name": "Etsiz barbunya pilaki",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2.5,
+        "et": 1,
+        "sebze": 1,
+        "yag": 1.75
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 347 kcal; KH 43.4 g, protein 13.9 g, yağ 14.1 g, sodyum 799 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 349.75 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98949/zeytinyagli-barbunya-pilaki.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 347,
+        "cho": 43.4,
+        "protein": 13.9,
+        "fat": 14.1,
+        "sodium": 799,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_038",
+      "name": "Zeytinyağlı taze fasulye",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sebze": 3,
+        "yag": 2.75
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Az şeker içeren zeytinyağlı tarif; sebze değişimi yaklaşık. Bakanlık tarifinin 1/6’i: 200 kcal; KH 18.5 g, protein 4.1 g, yağ 13.8 g, sodyum 798 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 219.75 kcal; KH 18.00 g, protein 6.00 g, yağ 13.75 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99099/fresh-beans-with-olive-oil.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 200,
+        "cho": 18.5,
+        "protein": 4.1,
+        "fat": 13.8,
+        "sodium": 798,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_039",
+      "name": "İmam bayıldı",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sebze": 3,
+        "yag": 2.75
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Yağ ve az şeker içeren tarif. Bakanlık tarifinin 1/6’i: 197 kcal; KH 17.7 g, protein 3.6 g, yağ 13.8 g, sodyum 796 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 219.75 kcal; KH 18.00 g, protein 6.00 g, yağ 13.75 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99110/stuffed-eggplant-with-olive-oil.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 197,
+        "cho": 17.7,
+        "protein": 3.6,
+        "fat": 13.8,
+        "sodium": 796,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_040",
+      "name": "Türlü (etsiz)",
+      "cat": 2,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "sebze": 2,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Patates, sebze, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_041",
+      "name": "Etli türlü",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "et": 2,
+        "sebze": 2,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Et, patates, sebze, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_042",
+      "name": "Kabak mücveri (fırın)",
+      "cat": 2,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "et": 1,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Kabak, un, yumurta, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_043",
+      "name": "Patlıcan musakka",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sebze": 2,
+        "et": 1.125,
+        "yag": 1.625
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Yağda hafif kızartılan patlıcanlı tarif. Bakanlık tarifinin 1/6’i: 207 kcal; KH 12 g, protein 10.5 g, yağ 13.7 g, sodyum 822 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 214.75 kcal; KH 12.00 g, protein 10.75 g, yağ 13.75 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99097/eggplant-mousaka.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 207,
+        "cho": 12,
+        "protein": 10.5,
+        "fat": 13.7,
+        "sodium": 822,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_044",
+      "name": "Kıymalı ıspanak",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 1,
+        "ekmek": 0.5,
+        "sebze": 1.25,
+        "yag": 0.5
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 165 kcal; KH 14.1 g, protein 11.1 g, yağ 8.1 g, sodyum 687 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 165.5 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99113/spinach-with-ground-meat.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 165,
+        "cho": 14.1,
+        "protein": 11.1,
+        "fat": 8.1,
+        "sodium": 687,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_045",
+      "name": "Kıymalı kapuska",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 1,
+        "sebze": 2,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Lahana, kıyma, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_046",
+      "name": "Zeytinyağlı yaprak sarma",
+      "cat": 2,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "sebze": 0.5,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Pirinç, yaprak, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_047",
+      "name": "Zeytinyağlı enginar (garnitürlü)",
+      "cat": 2,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 0.5,
+        "sebze": 2,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Enginar, garnitür, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_048",
+      "name": "Nohutlu pilav",
+      "cat": 3,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "et": 0.5,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Pirinç, nohut, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_049",
+      "name": "Şehriyeli bulgur pilavı",
+      "cat": 3,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Bulgur, şehriye, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_050",
+      "name": "Sebzeli bulgur pilavı",
+      "cat": 3,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Bulgur, sebze, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_051",
+      "name": "Meyhane pilavı (etsiz)",
+      "cat": 3,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Bulgur, domates, biber, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_052",
+      "name": "İç pilav",
+      "cat": 3,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 3.5,
+        "et": 0.75,
+        "tohum": 0.875,
+        "yag": 1.5
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Ciğer, çam fıstığı ve kuş üzümü içeren tarif. Bakanlık tarifinin 1/6’i: 408 kcal; KH 53.4 g, protein 13.2 g, yağ 15.5 g, sodyum 1012 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 403.62 kcal; KH 52.50 g, protein 13.25 g, yağ 15.62 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98986/pilaf-with-liver-and-nuts.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 408,
+        "cho": 53.4,
+        "protein": 13.2,
+        "fat": 15.5,
+        "sodium": 1012,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_053",
+      "name": "Ankara tava",
+      "cat": 3,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 3,
+        "et": 2,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Arpa şehriye, et, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_054",
+      "name": "Fırın makarna",
+      "cat": 3,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 3,
+        "et": 1,
+        "peynir": 0.5,
+        "sut": 0.5,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Makarna, yumurta, peynir, süt, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_055",
+      "name": "Yoğurtlu erişte",
+      "cat": 3,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "sut": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Erişte, yoğurt, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_056",
+      "name": "Menemen",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 0.75,
+        "sebze": 0.75,
+        "yag": 2.25
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 179 kcal; KH 4.7 g, protein 6.4 g, yağ 15.2 g, sodyum 848 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 177 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98925/egg-with-vegetables.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 179,
+        "cho": 4.7,
+        "protein": 6.4,
+        "fat": 15.2,
+        "sodium": 848,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_057",
+      "name": "Peynirli omlet",
+      "cat": 1,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 2,
+        "peynir": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Yumurta, peynir, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_058",
+      "name": "Çılbır",
+      "cat": 1,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "et": 0.75,
+        "sut": 0.5,
+        "yag": 0.5
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 129 kcal; KH 3.6 g, protein 7.3 g, yağ 9.3 g, sodyum 873 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 131.25 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-98928/poached-egg-with-yogurt.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 129,
+        "cho": 3.6,
+        "protein": 7.3,
+        "fat": 9.3,
+        "sodium": 873,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_059",
+      "name": "Kuymak",
+      "cat": 7,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "peynir": 2,
+        "yag": 2
+      },
+      "note": "TARİF TASLAĞI • Mısır unu, peynir, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_060",
+      "name": "Bazlama tost (peynirli)",
+      "cat": 7,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 3,
+        "peynir": 2,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Bazlama, peynir, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_061",
+      "name": "Peynirli gözleme",
+      "cat": 7,
+      "measure": "1 tarif porsiyonu (tarifin 1/10’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 3.125,
+        "peynir": 1.5,
+        "yag": 4.125
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Beyaz peynirli, yağda pişirilen 1 gözleme. Bakanlık tarifinin 1/10’i: 481 kcal; KH 47.2 g, protein 15.3 g, yağ 25.1 g, sodyum 717 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 474.62 kcal; KH 46.88 g, protein 15.25 g, yağ 25.12 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99062/gozleme-with-cheese.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 481,
+        "cho": 47.2,
+        "protein": 15.3,
+        "fat": 25.1,
+        "sodium": 717,
+        "servings": 10
+      }
+    },
+    {
+      "id": "mutfak26_062",
+      "name": "Patatesli gözleme",
+      "cat": 7,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 4,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Hamur, patates, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_063",
+      "name": "Su böreği",
+      "cat": 7,
+      "measure": "1 tarif porsiyonu (tarifin 1/15’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1.5,
+        "peynir": 0.75,
+        "yag": 2
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/15’i: 242 kcal; KH 24.3 g, protein 7 g, yağ 12.7 g, sodyum 1443 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 230.25 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99086/water-pastry.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 242,
+        "cho": 24.3,
+        "protein": 7,
+        "fat": 12.7,
+        "sodium": 1443,
+        "servings": 15
+      }
+    },
+    {
+      "id": "mutfak26_064",
+      "name": "Sigara böreği (fırın)",
+      "cat": 7,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "peynir": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Yufka, peynir, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_065",
+      "name": "Kıymalı börek",
+      "cat": 7,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 3,
+        "et": 2,
+        "yag": 2
+      },
+      "note": "TARİF TASLAĞI • Yufka, kıyma, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_066",
+      "name": "Patatesli börek",
+      "cat": 7,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 4,
+        "yag": 2
+      },
+      "note": "TARİF TASLAĞI • Yufka, patates, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_067",
+      "name": "Peynirli pide",
+      "cat": 7,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 4,
+        "peynir": 2,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Hamur, peynir, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_068",
+      "name": "Kıymalı pide (açık)",
+      "cat": 7,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 4,
+        "et": 2,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Hamur, kıyma, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_069",
+      "name": "Etli ekmek (Konya tipi)",
+      "cat": 7,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 4,
+        "et": 2,
+        "sebze": 0.5,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Hamur, et, sebze, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_070",
+      "name": "Pişi",
+      "cat": 7,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "yag": 2
+      },
+      "note": "TARİF TASLAĞI • Hamur, kızartma yağı. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_071",
+      "name": "Cacık",
+      "cat": 4,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sut": 0.75,
+        "sebze": 0.25,
+        "yag": 0.25
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 99 kcal; KH 8.3 g, protein 4.5 g, yağ 5.5 g, sodyum 816 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 104.75 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99002/cacik-cucumber---yogurt-salad.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 99,
+        "cho": 8.3,
+        "protein": 4.5,
+        "fat": 5.5,
+        "sodium": 816,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_072",
+      "name": "Haydari",
+      "cat": 4,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "peynir": 0.5,
+        "sut": 0.5,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Süzme yoğurt, peynir, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_073",
+      "name": "Yoğurtlu semizotu",
+      "cat": 4,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sut": 1,
+        "sebze": 1
+      },
+      "note": "TARİF TASLAĞI • Yoğurt, semizotu. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_074",
+      "name": "Humus",
+      "cat": 2,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2.25,
+        "et": 1.25,
+        "tohum": 1,
+        "yag": 4.375
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Tahin ve zeytinyağlı tarif; meze için tam tarif porsiyonu büyüktür. Bakanlık tarifinin 1/6’i: 478 kcal; KH 33.3 g, protein 14.1 g, yağ 32.9 g, sodyum 807 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 489.12 kcal; KH 33.75 g, protein 14.00 g, yağ 33.12 g. Resmî değişim tablosu değildir. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99009/humus-mashed-chick-peas-with-tahin.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 478,
+        "cho": 33.3,
+        "protein": 14.1,
+        "fat": 32.9,
+        "sodium": 807,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_075",
+      "name": "Fava",
+      "cat": 2,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "et": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Kuru bakla, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_076",
+      "name": "Piyaz",
+      "cat": 2,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 2,
+        "et": 1,
+        "sebze": 1,
+        "yag": 1
+      },
+      "note": "TARİF TASLAĞI • Kuru fasulye, sebze, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_077",
+      "name": "Gavurdağı salatası",
+      "cat": 6,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sebze": 1,
+        "yag": 1,
+        "tohum": 1
+      },
+      "note": "TARİF TASLAĞI • Domates, sebze, ceviz, yağ. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_078",
+      "name": "Çoban salata (yağlı)",
+      "cat": 6,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sebze": 1,
+        "yag": 0.75
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 58 kcal; KH 6.2 g, protein 1.4 g, yağ 3.6 g, sodyum 398 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 65.75 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99014/shepherds-salad.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 58,
+        "cho": 6.2,
+        "protein": 1.4,
+        "fat": 3.6,
+        "sodium": 398,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_079",
+      "name": "Köz patlıcan salatası",
+      "cat": 6,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "sebze": 1.75,
+        "yag": 3.5
+      },
+      "note": "RESMÎ TARİF / YAKLAŞIK DEĞİŞİM • Bakanlık tarifinin 1/6’i: 195 kcal; KH 10.6 g, protein 2.3 g, yağ 17.1 g, sodyum 660 mg. Pişmiş gramaj yayımlanmamış. Uygulama değişim modeli: 213.5 kcal; resmî değişim tablosu değildir. Tarif, yağ ve tuz farklılıklarını kontrol edin. Sağlık durumunda diyetisyen porsiyon sınırı tanımlamalıdır.",
+      "source": "https://www.ktb.gov.tr/EN-99006/eggplant-salad.html",
+      "catalogOnly": false,
+      "recipeVerified": true,
+      "sourceNutrition": {
+        "kcal": 195,
+        "cho": 10.6,
+        "protein": 2.3,
+        "fat": 17.1,
+        "sodium": 660,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_080",
+      "name": "Rus salatası",
+      "cat": 2,
+      "measure": "1 örnek tarif porsiyonu",
+      "amount": null,
+      "unit": "",
+      "ex": {
+        "ekmek": 1,
+        "sebze": 1,
+        "yag": 2
+      },
+      "note": "TARİF TASLAĞI • Patates, sebze, mayonez yağı. Belirtilen değişimlerin toplamı için örnek model; tartılmış pişmiş porsiyon veya resmî analiz değildir. Gerçek tarifi diyetisyen doğrulamalıdır.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_081",
+      "name": "Baklava",
+      "cat": 8,
+      "measure": "1 tarif porsiyonu (tarifin 1/12’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "RESMÎ KAYNAK / SEÇİME KAPALI • Kaynak: 425 kcal; KH 58.2 g, protein 6.4 g, yağ 19.5 g, sodyum 190 mg. Pişmiş gramaj yayımlanmamış. İlave şeker için ayrı değişim modeli gerekir.",
+      "source": "https://www.ktb.gov.tr/EN-98864/baklava.html",
+      "catalogOnly": true,
+      "sourceNutrition": {
+        "kcal": 425,
+        "cho": 58.2,
+        "protein": 6.4,
+        "fat": 19.5,
+        "sodium": 190,
+        "servings": 12
+      }
+    },
+    {
+      "id": "mutfak26_082",
+      "name": "Şöbiyet",
+      "cat": 8,
+      "measure": "Tarif doğrulaması gerekli",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "İNCELEME KAYDI • Yufka, şerbet, kaymaklı iç, yağ. Şeker, yağ ve tarif miktarları doğrulanmadan değişim hesaplanmaz; menüye eklenemez. Diyetisyen doğrulanmış tarif için kendi besin kaydını oluşturabilir.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_083",
+      "name": "Kadayıf",
+      "cat": 8,
+      "measure": "Tarif doğrulaması gerekli",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "İNCELEME KAYDI • Kadayıf, şerbet, yağ. Şeker, yağ ve tarif miktarları doğrulanmadan değişim hesaplanmaz; menüye eklenemez. Diyetisyen doğrulanmış tarif için kendi besin kaydını oluşturabilir.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_084",
+      "name": "Künefe",
+      "cat": 8,
+      "measure": "Tarif doğrulaması gerekli",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "İNCELEME KAYDI • Kadayıf, şerbet, peynir, yağ. Şeker, yağ ve tarif miktarları doğrulanmadan değişim hesaplanmaz; menüye eklenemez. Diyetisyen doğrulanmış tarif için kendi besin kaydını oluşturabilir.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_085",
+      "name": "Revani",
+      "cat": 8,
+      "measure": "Tarif doğrulaması gerekli",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "İNCELEME KAYDI • İrmik, şerbet, yağ. Şeker, yağ ve tarif miktarları doğrulanmadan değişim hesaplanmaz; menüye eklenemez. Diyetisyen doğrulanmış tarif için kendi besin kaydını oluşturabilir.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_086",
+      "name": "Şekerpare",
+      "cat": 8,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "RESMÎ KAYNAK / SEÇİME KAPALI • Kaynak: 446 kcal; KH 61.9 g, protein 6.3 g, yağ 19.7 g, sodyum 211 mg. Pişmiş gramaj yayımlanmamış. İlave şeker için ayrı değişim modeli gerekir.",
+      "source": "https://www.ktb.gov.tr/EN-98891/sugar-balls-with-syrup.html",
+      "catalogOnly": true,
+      "sourceNutrition": {
+        "kcal": 446,
+        "cho": 61.9,
+        "protein": 6.3,
+        "fat": 19.7,
+        "sodium": 211,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_087",
+      "name": "Lokma",
+      "cat": 8,
+      "measure": "Tarif doğrulaması gerekli",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "İNCELEME KAYDI • Hamur, şerbet, kızartma yağı. Şeker, yağ ve tarif miktarları doğrulanmadan değişim hesaplanmaz; menüye eklenemez. Diyetisyen doğrulanmış tarif için kendi besin kaydını oluşturabilir.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_088",
+      "name": "İrmik helvası",
+      "cat": 8,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "RESMÎ KAYNAK / SEÇİME KAPALI • Kaynak: 540 kcal; KH 79 g, protein 6.4 g, yağ 22.7 g, sodyum 208 mg. Pişmiş gramaj yayımlanmamış. İlave şeker için ayrı değişim modeli gerekir.",
+      "source": "https://www.ktb.gov.tr/EN-98886/semolina-halva.html",
+      "catalogOnly": true,
+      "sourceNutrition": {
+        "kcal": 540,
+        "cho": 79,
+        "protein": 6.4,
+        "fat": 22.7,
+        "sodium": 208,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_089",
+      "name": "Un helvası",
+      "cat": 8,
+      "measure": "Tarif doğrulaması gerekli",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "İNCELEME KAYDI • Un, şeker, yağ. Şeker, yağ ve tarif miktarları doğrulanmadan değişim hesaplanmaz; menüye eklenemez. Diyetisyen doğrulanmış tarif için kendi besin kaydını oluşturabilir.",
+      "source": "https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html",
+      "catalogOnly": true
+    },
+    {
+      "id": "mutfak26_090",
+      "name": "Sütlaç (şekerli)",
+      "cat": 8,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "RESMÎ KAYNAK / SEÇİME KAPALI • Kaynak: 299 kcal; KH 61.6 g, protein 6.5 g, yağ 3.2 g, sodyum 85 mg. Pişmiş gramaj yayımlanmamış. İlave şeker için ayrı değişim modeli gerekir.",
+      "source": "https://www.ktb.gov.tr/EN-98883/rice-pudding.html",
+      "catalogOnly": true,
+      "sourceNutrition": {
+        "kcal": 299,
+        "cho": 61.6,
+        "protein": 6.5,
+        "fat": 3.2,
+        "sodium": 85,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_091",
+      "name": "Kazandibi",
+      "cat": 8,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "RESMÎ KAYNAK / SEÇİME KAPALI • Kaynak: 329 kcal; KH 67.9 g, protein 6.3 g, yağ 3.9 g, sodyum 84 mg. Pişmiş gramaj yayımlanmamış. İlave şeker için ayrı değişim modeli gerekir.",
+      "source": "https://www.ktb.gov.tr/EN-98862/baked-and-caramelized-pudding.html",
+      "catalogOnly": true,
+      "sourceNutrition": {
+        "kcal": 329,
+        "cho": 67.9,
+        "protein": 6.3,
+        "fat": 3.9,
+        "sodium": 84,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_092",
+      "name": "Tavukgöğsü tatlısı",
+      "cat": 8,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "RESMÎ KAYNAK / SEÇİME KAPALI • Kaynak: 368 kcal; KH 69.8 g, protein 10 g, yağ 5.5 g, sodyum 96 mg. Pişmiş gramaj yayımlanmamış. İlave şeker için ayrı değişim modeli gerekir.",
+      "source": "https://www.ktb.gov.tr/EN-98866/chicken-breast-pudding.html",
+      "catalogOnly": true,
+      "sourceNutrition": {
+        "kcal": 368,
+        "cho": 69.8,
+        "protein": 10,
+        "fat": 5.5,
+        "sodium": 96,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_093",
+      "name": "Güllaç",
+      "cat": 8,
+      "measure": "1 tarif porsiyonu (tarifin 1/10’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "RESMÎ KAYNAK / SEÇİME KAPALI • Kaynak: 235 kcal; KH 33.3 g, protein 30.2 g, yağ 9.3 g, sodyum 76 mg. Pişmiş gramaj yayımlanmamış. İlave şeker için ayrı değişim modeli gerekir. Kaynak enerji ve makro değerleri tutarsız; teyit gerekir.",
+      "source": "https://www.ktb.gov.tr/EN-98871/gullac.html",
+      "catalogOnly": true,
+      "sourceNutrition": {
+        "kcal": 235,
+        "cho": 33.3,
+        "protein": 30.2,
+        "fat": 9.3,
+        "sodium": 76,
+        "servings": 10
+      }
+    },
+    {
+      "id": "mutfak26_094",
+      "name": "Kabak tatlısı",
+      "cat": 8,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "RESMÎ KAYNAK / SEÇİME KAPALI • Kaynak: 328 kcal; KH 54.9 g, protein 2.7 g, yağ 3.4 g, sodyum 2 mg. Pişmiş gramaj yayımlanmamış. İlave şeker için ayrı değişim modeli gerekir. Kaynak enerji ve makro değerleri tutarsız; teyit gerekir.",
+      "source": "https://www.ktb.gov.tr/EN-98880/pumpkin-dessert.html",
+      "catalogOnly": true,
+      "sourceNutrition": {
+        "kcal": 328,
+        "cho": 54.9,
+        "protein": 2.7,
+        "fat": 3.4,
+        "sodium": 2,
+        "servings": 6
+      }
+    },
+    {
+      "id": "mutfak26_095",
+      "name": "Ayva tatlısı",
+      "cat": 8,
+      "measure": "1 tarif porsiyonu (tarifin 1/6’i)",
+      "amount": null,
+      "unit": "",
+      "ex": {},
+      "note": "RESMÎ KAYNAK / SEÇİME KAPALI • Kaynak: 221 kcal; KH 51.7 g, protein 1.1 g, yağ 2.5 g, sodyum 11 mg. Pişmiş gramaj yayımlanmamış. İlave şeker için ayrı değişim modeli gerekir.",
+      "source": "https://www.ktb.gov.tr/EN-98881/quince-dessert.html",
+      "catalogOnly": true,
+      "sourceNutrition": {
+        "kcal": 221,
+        "cho": 51.7,
+        "protein": 1.1,
+        "fat": 2.5,
+        "sodium": 11,
+        "servings": 6
+      }
+    }
+  ]
+}

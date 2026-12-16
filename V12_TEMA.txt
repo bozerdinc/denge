@@ -1,0 +1,1 @@
+Denge v12: kullanıcı modu adaçayı yeşili ve krem; diyetisyen modu lacivert ve buz mavisi. Yazdırma temaları değişmedi. Mevcut kurulumda sadece index.html ve sw.js dosyalarını değiştirin. foods.json dosyanızı koruyun.
