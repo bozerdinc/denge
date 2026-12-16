@@ -1,6 +1,6 @@
 /* Only public application assets are cached. No patient records enter Cache Storage. */
 const PREFIX = 'denge-pwa:' + self.registration.scope + ':';
-const CACHE = PREFIX + 'v2';
+const CACHE = PREFIX + 'v3';
 const ROOT = new URL(self.registration.scope);
 const HOME = new URL('index.html', ROOT).href;
 const ASSETS = ['index.html','manifest.webmanifest','icon-192.png','icon-512.png','maskable-512.png'].map(p=>new URL(p,ROOT).href);

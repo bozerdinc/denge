@@ -9,3 +9,5 @@ DENGE – PWA KURULUM
 Veriler tarayıcıda tutulur; şifreli değildir. Aynı origin ve tarayıcı profili korunursa eski localStorage kayıtları normalde korunur. iOS'ta ana ekran uygulaması ayrı depolama kullanabilir; gerekirse JSON yedeğini içe aktarın. Yedekler sağlık bilgileri içerebilir; herkese açık depoya yüklemeyin.
 Yeni sürüm yayınlarken sw.js içindeki CACHE sürümünü de artırın.
 Renk temaları görsel tercihtir, klinik kural değildir.
+
+Diyetisyen modu açılışta kilitlidir. Kullanıcı moduna dönünce veya sayfa yeniden yüklenince tekrar şifre gerekir. Bu istemci tarafında basit bir arayüz kilididir; kaynak koddan aşılabilir, gerçek yetkilendirme veya veri şifrelemesi değildir.
