@@ -1,0 +1,9 @@
+Türk mutfağı inceleme kütüphanesi — 16.12.2026
+
+Kültür ve Turizm Bakanlığı, tarif arşivi (genel mutfak referansı): https://ekitap.ktb.gov.tr/TR-78764/yiyecek-icecek-cesitleri-ve-tarifleri.html
+TürKomp: https://turkomp.tarimorman.gov.tr/main
+TÜBER 2022: https://hsgm.saglik.gov.tr/depo/birimler/saglikli-beslenme-ve-hareketli-hayat-db/Dokumanlar/Rehberler/Turkiye_Beslenme_Rehber_TUBER_2022_min.pdf
+
+Yeni tarifler resmi besin analizi veya resmi porsiyon tablosu değildir. Model değişimleri önceki Denge katsayılarıyla oluşturuldu; klinik kullanım öncesi malzeme ağırlıkları, pişmiş verim, porsiyon ve bileşim doğrulanmalıdır. Tatlılara değişim atanmadı. Kayıtlar inceleme amaçlı olup menü seçimine kapalıdır. Mevcut kayıtlar değişmedi.
+
+16.12.2026: 16 KTB tarifinin porsiyon başı makro ve enerji değerleri kontrol edildi. Gramaj kaynağı yoksa tarifin kesri kullanıldı. Değişim sayıları yaklaşık model, resmi değişim tablosu değil. Diğer 79 kayıt inceleme taslağı. Yeni tarifler otomatik menüye girmez. Sağlık durumu seçiliyse pozitif diyetisyen sınırı gerekir. TARIF_DOGRULAMA.csv kaynakları içerir.
